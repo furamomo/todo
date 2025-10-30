@@ -1,0 +1,133 @@
+
+.status--success {
+    width:                 100%;
+    padding:          15px 30px;
+    background-color: #d1e7dd;
+    border: 1px solid #d1e7dd;
+    color:            #0f5132;
+    overflow:            hidden;
+    margin:              0 auto;
+}
+
+.status--error {
+    width:                 100%;
+    padding:          15px 30px;
+    background-color: #f8d7da;
+    border: 1px solid #f5c2c7;
+    color:            #842029;
+    overflow:            hidden;
+    margin:              0 auto;
+}
+
+.status--error ul{
+    margin: 0;
+    padding: 0;
+}
+
+
+.content {
+    margin:    0 auto;
+    max-width: 1230px;
+}
+
+.form {
+    margin: 80px auto;
+    width:        70%;
+}
+
+.form__body {
+    display:                  flex;
+    justify-content: space-between;
+    align-items:            center;
+}
+
+.form__item {
+    width: 70%;
+}
+
+.form__input {
+    width:              100%;
+    padding:            15px;
+    border: 2px solid #eee;
+    border-radius:       3px;
+}
+
+.form__buttons {
+    width:               20%;
+    padding:            15px;
+    background-color: #000;
+    color:            #fff;
+    border:             none;
+    border-radius:       3px;
+}
+
+.list {
+    margin:    0 auto;
+    max-width: 1230px;
+}
+
+.list__inner {
+    margin: 0 auto;
+    width:     70%;
+}
+
+.list__items {
+    width:                     100%;
+    padding:                    5px;
+    border-bottom: 2px solid #eee;
+}
+
+.list__title-text {
+    padding: 10px 5px;
+    font-size:   22px;
+    font-weight: bold;
+    text-align:  left;
+}
+
+
+
+.list__text {
+    display: flex;
+    width: 100%;
+}
+
+.list__form {
+    width:                    100%;
+    display:                  flex;
+    justify-content: space-between;
+    align-items:            center;
+}
+
+.list__input {
+    width:        80%;
+    padding: 20px 5px;
+    border:      none;
+}
+
+.list__actions {
+    width: 20%;
+}
+
+.list__buttons {
+    display:                  flex;
+    justify-content:        center;
+    align-items:            center;
+}
+
+.list__button {
+    padding: 8px 16px;
+}
+
+.list__button--update {
+    background-color:#0000ff;
+    color:              #fff;
+    border:               none;
+    border-radius:         3px;
+}
+
+.list__button--delete {
+    background-color: #ff0000;
+    color:               #fff;
+    border:                none;
+    border-radius:          3px;
+}
